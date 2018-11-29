@@ -1,4 +1,3 @@
-# Pre-reqs
 ## Connect to Office 365 PowerShell
 [https://docs.microsoft.com/en-us/office365/enterprise/powershell/connect-to-office-365-powershell](https://docs.microsoft.com/en-us/office365/enterprise/powershell/connect-to-office-365-powershell)
 ## Connect to Exachange Online without MFA	
