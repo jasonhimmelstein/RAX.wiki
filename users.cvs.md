@@ -1,0 +1,1 @@
+The users.csv file is the input file that needs to list out the User Principle Name (UPN) of the users you want to pull the information from. Replace the upn in the file with your users. You can do this via notepad or excel but save back into the .csv file format
