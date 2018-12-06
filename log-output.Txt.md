@@ -1,0 +1,1 @@
+The log-output.Txt file is an example of the output file
